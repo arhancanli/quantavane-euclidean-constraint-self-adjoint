@@ -1,0 +1,31 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output of a program, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install numpy
+      - name: The vertex operator with spin matrices, with control
+        run: ./run_and_check.sh python3 check_vertex_spins.py
+      - name: The same operator on the group, with control
+        run: ./run_and_check.sh python3 check_vertex_group.py
+      - name: The criterion on Jacobi matrices, with control
+        run: ./run_and_check.sh python3 check_criterion.py
+      - name: The count of loops on trees, exact, with control
+        run: ./run_and_check.sh python3 check_counting.py

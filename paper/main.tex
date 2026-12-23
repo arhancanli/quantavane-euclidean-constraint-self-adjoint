@@ -1,0 +1,232 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\eps}{\varepsilon}
+\newcommand{\cS}{\mathcal S}\newcommand{\cH}{\mathcal H}\newcommand{\cT}{\mathcal T}\newcommand{\cD}{\mathcal D}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\ord}{\operatorname{ord}}\newcommand{\Sym}{\operatorname{Sym}}\newcommand{\Isom}{\operatorname{Isom}}
+\newcommand{\norm}[1]{\lVert#1\rVert}\newcommand{\abs}[1]{\lvert#1\rvert}\newcommand{\ip}[2]{\langle#1,#2\rangle}
+\emergencystretch=1.5em
+\title{\vspace{-8mm}The symmetric Euclidean Hamiltonian constraint\\of loop quantum gravity is essentially self-adjoint}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, 24 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In 1996 Thiemann constructed a symmetric Euclidean Hamiltonian constraint for loop quantum gravity, proved that it has self-adjoint extensions, and conjectured that the extension is unique. We prove this for every real lapse function, if each pair of edges at a vertex has one fixed arc. A rule of this kind is needed for the operator to be symmetric. The volume operator is a square root, so its commutator with a holonomy grows at most linearly in the spins, and one action of the constraint changes the spins by a bounded amount. A cut-off argument of Carleman type then excludes further extensions. The same argument covers constraints of this form on a fixed finite graph, together with any symmetric term that keeps the spins. With a count of graph symmetries it also covers the symmetric scalar constraint of Assanioussi, Lewandowski and M\"akinen, whose loops change the valence of the vertices, and in part a scalar field clock. The Lorentzian constraint of Thiemann is not covered. So once the arcs and the ordering are fixed, no further choice is needed to define the operator. It does not solve the constraint.
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question}
+A symmetric operator on a Hilbert space can have no self-adjoint extension, exactly one, or infinitely many. Only a self-adjoint operator has a spectral resolution. If the closure of the operator is already self-adjoint, the operator is called \emph{essentially self-adjoint}; the extension is then unique and nothing has to be chosen.
+
+In \cite{Q1,Q2} Thiemann constructed the Hamiltonian constraint of loop quantum gravity. For the Euclidean part he gave a symmetric version $H^E[N]$, where $N$ is the lapse function, and proved by von Neumann's theorem that self-adjoint extensions exist. On uniqueness he wrote: ``We conjecture, that $\hat H^E[N]$ is even essentially self-adjoint'' \cite[end of Section~3.2.2]{Q2}. The same section notes that the operator is symmetric on the functions of the finite graph which its powers can reach, and that essential self-adjointness on these functions is not known. His review of 2001 calls this likely, without a proof \cite[p.~176]{T1}.
+
+For later versions of the constraint the question was asked again. The authors of \cite{ALM} call the existence of self-adjoint extensions of their symmetric constraint open (after their equation (IV.24)). So do the authors of \cite{AALM} for the self-adjointness of a Hamiltonian with a scalar field as clock (their footnote~5). Zhang, Lewandowski and Ma \cite{ZLM} proved essential self-adjointness for a graph changing operator of this kind on one two-valent vertex.
+
+\subsection{Results}
+\begin{theorem}\label{A} Let $H^E[N]$ be the symmetric Euclidean Hamiltonian constraint of \cite[Section~3.2]{Q2}, that is, the second line of \cite[(3.10)]{Q1} with the Ashtekar--Lewandowski volume and with the loops of \cite[Section~3.2.1]{Q2}. For every real lapse $N$ it is essentially self-adjoint on the domain $\cD$ of Section~\ref{secA}.\end{theorem}
+The domain $\cD$ is spanned by the spin networks whose graph lies between a piecewise analytic graph $g_0$ and one finite graph $G(g_0)$, which is $g_0$ together with one fixed arc for each pair of edges at each vertex. It contains all spin networks on piecewise analytic graphs. States with an arc at another place are left out, because the operator is not symmetric when they are included; Section~\ref{secA} explains this. Every symmetric extension of $H^E[N]|_\cD$, for example to functions which are three times differentiable, has the same closure.
+
+\begin{theorem}\label{B} Let $G$ be a finite graph in which every edge has two different end points, and let $\cS$ be the span of its spin network functions. Let $N_v\in\R$ for the vertices $v$, and let $H=E+D$ on $\cS$. Here $E$ is a finite symmetrised sum of terms
+\[N_v\tr\bigl(h_a\,h_s[h_s^{-1},V_v]\bigr),\]
+with holonomies $h_a$, $h_s$ in the same irreducible representation of $SU(2)$, along a closed path $a$ of edges of $G$ from $v$ to $v$ and along an edge $s$ that starts at $v$; $V_v$ is the Ashtekar--Lewandowski or the Rovelli--Smolin volume at $v$ \cite{AL,RSm}; and $D$ is any symmetric operator on $\cS$ that keeps all edge spins. Then $H$ is essentially self-adjoint on $\cS$. If $D$ commutes with gauge transformations, the same holds on the gauge invariant part.\end{theorem}
+Every finite graph has this form after its edges are subdivided. The theorem covers lattice versions of the Euclidean constraint, with any symmetric operator built from the fluxes $J_e\cdot J_{e'}$ at the vertices as the term $D$, for example a curvature operator. The same holds on an infinite graph if only finitely many $N_v$ are not zero.
+
+\begin{theorem}\label{C} Let $C_{\rm sym}(N)$ be the symmetric scalar constraint of \cite[(IV.24)]{ALM}, Euclidean plus Lorentzian part. For every real lapse $N$ it is essentially self-adjoint, already on the span of the spin network states of the space $\cH_{\rm vtx}$ of \cite{ALM}.\end{theorem}
+So self-adjoint extensions exist and there is exactly one.
+
+\begin{theorem}\label{D} Let $H^T_x$ be the operator of \cite[(III.102), (III.103)]{AALM} at the point $x$, and let $n(x)$ be the number of edges at $x$. If its coefficient satisfies $\abs{\kappa_1(x)}\le k/n(x)$ with a constant $k$, then $H^T_x+(H^T_x)^\dagger$ is essentially self-adjoint on the span of the spin network states of $\cH_{\rm vtx}$, and so is every finite real linear combination of such operators over points $x$. There is no condition on the other coefficient $\kappa_2$.\end{theorem}
+The condition holds if one averages over the pairs of edges. It fails for a constant $\kappa_1$. Both are allowed in \cite{AALM}; a constant is needed there only if one wants consistency between different graphs (after their equation (III.76)). The physical Hamiltonian \cite[(III.105)]{AALM} is a sum over points of square roots of these operators. Theorem~\ref{D} defines the root of the positive part at one point by the spectral theorem. We make no claim about the sum over several points.
+
+\subsection{Why it is true}
+In a state of spin $j$ the volume has size $j^{3/2}$, and one expects the commutator with a holonomy to behave like a derivative, of size $j^{1/2}$. Near states of zero volume this is false, because the volume is a square root: $\sqrt{\abs Q}$ can change by $\sqrt{\abs{\delta Q}}$, and $\delta Q$ has size $j^2$. But even this worst case is only of size $j$. So one action of the constraint moves the spins by a bounded amount, with a coefficient at most linear in the spins. In classical terms $\abs{dj/dt}\le Cj$. No spin becomes infinite in a finite time, and so no boundary condition at infinite spin is needed. With a coefficient of size $j^2$ the argument fails, and such operators can have many extensions. The square root in the volume is what makes the theorem true.
+
+For Theorems~\ref{C} and \ref{D} the new loops carry a fixed spin and it is the valence $n$ of the vertex that grows. The averaging over triples of edges makes each loop an operator of size $1/n$, and there are $n^2$ loops. The states are averaged over diffeomorphisms, so one has to count how many of the $n^2$ loops give the same state. This count is at most $n^2(\log n)^2$, which is just small enough.
+
+\subsection{Meaning and limits}
+The spectrum of the operator, and the space of solutions defined through that spectrum, involve no hidden further choice. The limits are these.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item Only the Euclidean part of Thiemann's constraint is treated, not his Lorentzian constraint (Section~\ref{notcov}).
+\item The theorems give the uniqueness of a self-adjoint operator. They are not a solution of the dynamics. They do not show that zero is in the spectrum, and they say nothing about the constraint algebra, anomalies, or the classical limit.
+\item For a constraint, $\exp(-itH)$ is a gauge motion and not an evolution in physical time.
+\item The choices made in the construction of the operator (loops, ordering, representation) remain.
+\item The constructions of \cite{Q1,Q2,AALM,ALM} are used as they are stated there. We list what we use and do not derive it again.
+\end{itemize}
+
+\subsection{Earlier work}
+The operator, its symmetry, the existence of extensions and the conjecture are due to Thiemann. A search by title and by phrase among the papers that cite \cite{Q2,ALM,ZLM} showed no earlier proof. We could not read the text of the book \cite{T2}; its table of contents has a section on essential self-adjointness for the flux operators, but none for the Hamiltonian constraint. The abstract criterion (Lemma~\ref{crit}) is of a well known type: Carleman's condition for Jacobi matrices \cite{Ak}, its block version \cite{Be}, and the commutator theorem of Nelson \cite{Ne}, \cite[Section~X.5]{RS}, which is the tool of \cite{ZLM}. Lemma~\ref{root} is a case of the operator H\"older estimates of Aleksandrov and Peller \cite{AP}, up to the constant; for positive matrices such estimates are older. We give short proofs of both.
+
+Theorem~\ref{D} does not settle the question left open in \cite{ZLM}. That paper uses another assignment of loops, where the valence stays and the spins grow, and it reports terms quadratic in the spins at vertices of valence three. Our criterion does not apply to such terms. In the physical Hamiltonian of algebraic quantum gravity \cite{GT} a square root of a positive operator is taken with its Friedrichs extension. That gives existence; it is a different operator from those treated here. In 2020 Thiemann wrote that a Hamiltonian which keeps the graph, the projection of the constraint to each graph with a Lorentzian part included, is essentially self-adjoint \cite[after (3.25)]{T3}. No proof is given there. That operator adds no arcs, and our estimates do not cover its Lorentzian part.
+
+\section{The criterion}
+\begin{lemma}\label{crit} Let $\cH=\bigoplus_{n\ge0}\cH_n$, let $\cS$ be the algebraic sum of dense subspaces $\cS_n\subset\cH_n$, and let $A$ be a symmetric operator on $\cS$. Suppose that its blocks $A_{mn}=P_mAP_n$ are bounded and that there are $r\in\mathbb N$ and a positive non-decreasing function $c$ with
+\[A_{mn}=0\ \ (\abs{m-n}>r),\qquad \norm{A_{mn}}\le c(\min(m,n))\ \ (m\ne n),\qquad \sum_{n\ge0}\frac1{c(n)}=\infty .\]
+Then $A$ is essentially self-adjoint. There is no condition on the size of the diagonal blocks $A_{nn}$.\end{lemma}
+\begin{proof} Since the blocks are bounded, the domain of the closure $\bar A$ contains all finite sums of vectors of the $\cH_n$. Let $A^*\psi=z\psi$ with $z=\pm i$. In components, $\sum_nA_{mn}\psi_n=z\psi_m$ for each $m$. For $L>0$ put
+\[g(n)=\max\Bigl(0,\,1-\frac1L\sum_{0\le k<n}\frac1{c(k)}\Bigr).\]
+By the divergence of the sum $g$ has finite support, and $g(n)\to1$ as $L\to\infty$. As $c$ is non-decreasing, $\abs{g(m)-g(n)}\le\abs{m-n}/(L\,c(\min(m,n)))$. The vector $\varphi=\sum_ng(n)\psi_n$ is a finite sum, so it lies in the domain of $\bar A$, and
+\[(\bar A\varphi)_m=\sum_nA_{mn}g(n)\psi_n=z\varphi_m+(K\psi)_m,\qquad K_{mn}=(g(n)-g(m))A_{mn}.\]
+The blocks satisfy $\norm{K_{mn}}\le\abs{m-n}/L$ for $0<\abs{m-n}\le r$ and vanish otherwise, so $\norm K\le\sum_{0<\abs d\le r}\abs d/L=r(r+1)/L$. Since $\ip\varphi{\bar A\varphi}$ is real, $\norm\varphi^2=\abs{\operatorname{Im}\ip\varphi{K\psi}}\le\norm\varphi\,\norm\psi\,r(r+1)/L$. As $L\to\infty$, $\varphi\to\psi$ and the right side tends to zero. So $\psi=0$.\end{proof}
+
+\begin{lemma}\label{glue} Let $A$ be a symmetric operator on $\cS=\sum_\alpha\cS_\alpha$, where each $\cS_\alpha$ is invariant and $A|_{\cS_\alpha}$ is essentially self-adjoint in the closure of $\cS_\alpha$. Then $A$ is essentially self-adjoint in the closure of $\cS$. The spaces $\cS_\alpha$ need not be orthogonal.\end{lemma}
+\begin{proof} Let $\psi$ in the closure of $\cS$ be orthogonal to $(A-z)\cS$, $z=\pm i$, and let $\psi_\alpha$ be its projection to the closure of $\cS_\alpha$. Then $\psi_\alpha$ is orthogonal to $(A-z)\cS_\alpha$, which is dense there, so $\psi_\alpha=0$. Hence $\psi$ is orthogonal to all $\cS_\alpha$, and $\psi=0$.\end{proof}
+
+\begin{proposition}\label{evol} In Lemma~\ref{crit} let $c(n)=c\,(1+n)$, and let $M=n$ on $\cH_n$. For $f\in\cS$ and $f_t=\exp(-it\bar A)f$,
+\[\ip{f_t}{(1+M)f_t}\le e^{K\abs t}\ip f{(1+M)f},\qquad K=c\,r(r+1).\]
+The evolutions generated by the truncated operators $P_{M\le R}\,\bar A\,P_{M\le R}$ converge strongly to $\exp(-it\bar A)$ as $R\to\infty$.\end{proposition}
+\begin{proof} Let $g(n)=\min(n,R)$. For $\psi\in\cS$, $\abs{\ip\psi{i[A,g]\psi}}\le\sum_{m\ne n}\abs{g(m)-g(n)}\,c\,(1+\min(m,n))\norm{\psi_m}\norm{\psi_n}$. A term is not zero only if $\min(m,n)<R$, and then $1+\min(m,n)\le((1+g(m))(1+g(n)))^{1/2}$. So the sum is at most $c\,r(r+1)\ip\psi{(1+g)\psi}$. As $g$ is bounded, this estimate extends to the domain of $\bar A$. Gronwall's inequality and $R\to\infty$ give the first claim. The truncated operators agree with $A$ on each fixed $f\in\cS$ for large $R$, and $\cS$ is a core, so they converge in the strong resolvent sense, and the unitary groups converge strongly \cite[Theorems VIII.21, VIII.25]{RS1}.\end{proof}
+In Theorems~\ref{A} and \ref{B} this applies on each fixed graph with $M$ equal to twice the sum of the edge spins: the mean total spin grows at most exponentially, with a constant that depends on the graph and the lapse.
+
+\section{The volume is a square root}
+\begin{lemma}\label{root} For self-adjoint matrices $A,B$ of the same size, $\bigl\|\abs A^{1/2}-\abs B^{1/2}\bigr\|\le\frac{4\sqrt2}\pi\norm{A-B}^{1/2}$.\end{lemma}
+\begin{proof} Let $q_t(x)=x^2/(x^2+t^2)$. Substituting $t=\abs xu$ and using $\int_0^\infty u^{-1/2}(1+u^2)^{-1}du=\pi/\sqrt2$ we get $\abs x^{1/2}=\frac{\sqrt2}\pi\int_0^\infty q_t(x)\,t^{-1/2}dt$. Put $d=\norm{A-B}$. From $1-q_t(x)=\frac t2\bigl((t+ix)^{-1}+(t-ix)^{-1}\bigr)$ and $\norm{(t\pm iA)^{-1}-(t\pm iB)^{-1}}\le d/t^2$ we get $\norm{q_t(A)-q_t(B)}\le d/t$. The norm is also at most $1$, since $0\le q_t\le1$. So the left side is at most $\frac{\sqrt2}\pi\bigl(\int_0^dt^{-1/2}dt+\int_d^\infty d\,t^{-3/2}dt\bigr)=\frac{\sqrt2}\pi\cdot4\sqrt d$.\end{proof}
+
+Let edges with germs $e_1,\dots,e_n$ start at a vertex $v$, and let $J_I=(J_I^1,J_I^2,J_I^3)$ be the $su(2)$ operators acting on the germ $e_I$, with spin $j_I$. The Ashtekar--Lewandowski volume at $v$ is
+\begin{equation}\label{vol}V_v=\kappa\,\abs{Q}^{1/2},\qquad Q=\sum_{I,J,K}\sigma_{IJK}\,\eps_{ijk}J_I^iJ_J^jJ_K^k,\end{equation}
+where $\sigma_{IJK}\in\{-1,0,1\}$ is the orientation of the three tangents and $\kappa>0$ is a constant. The Rovelli--Smolin volume is $\kappa\sum_{I<J<K}\abs{q_{IJK}}^{1/2}$ with $q_{IJK}=\eps_{ijk}J_I^iJ_J^jJ_K^k$. The norm of $J_I^i$ on spin $j_I$ is $j_I$. Put $s_v=\sum_Ij_I$.
+
+\begin{lemma}\label{vertex} Let $h$ be the holonomy in the spin $l$ representation along an edge $s$ that starts at $v$ with germ $e_K$ and has another end point. The matrix valued operator $X=h[h^{-1},V_v]$ keeps all edge spins, is self-adjoint on $L^2\otimes\C^{2l+1}$, and on the states with given spins
+\[\norm X\le 8\kappa\,l^{1/2}s_v\ \text{(Ashtekar--Lewandowski)},\qquad \norm X\le 3\kappa\,l^{1/2}n\,s_v\ \text{(Rovelli--Smolin)}.\]\end{lemma}
+\begin{proof} Let $U$ be the unitary operator $(Uf)(A)=h(A)f(A)$ on $L^2\otimes\C^{2l+1}$. Then $X=V_v\otimes1-U(V_v\otimes1)U^*$. The holonomy is covariant under left multiplication at $v$. So $UJ_KU^*=J_K+T$, where $T$ is a spin $l$ representation of $su(2)$ on $\C^{2l+1}$ that commutes with all $J_I$, and $UJ_IU^*=J_I$ for $I\ne K$. Hence $UV_vU^*=\kappa\abs{Q'}^{1/2}$ with
+\[Q'-Q=3\sum_{I,J\ne K}\sigma_{IJK}\,\eps_{ijk}J_I^iJ_J^jT^k ,\]
+because $Q$ is linear in $J_K$ and its three places give the same contribution. $Q$ and $Q'$ commute with all Casimir operators $J_I^2$ and do not act elsewhere, so $X$ keeps the spins. On given spins all operators are finite matrices, and $\norm{Q'-Q}\le3\cdot6\,l\sum_{I\ne J}j_Ij_J\le18\,l\,s_v^2$. Lemma~\ref{root} gives $\norm X\le\kappa\frac{4\sqrt2}\pi\sqrt{18\,l}\,s_v\le8\kappa\,l^{1/2}s_v$. For the Rovelli--Smolin volume only the triples that contain $K$ change. For each of them the change of $q$ has norm at most $6\,l\,j_Ij_J$, so $\norm X\le\kappa\frac{4\sqrt2}\pi\sqrt{6\,l}\sum_{I<J}(j_Ij_J)^{1/2}$, and $\sum_{I<J}(j_Ij_J)^{1/2}\le\frac12\sum_{I<J}(j_I+j_J)\le\frac12n\,s_v$.\end{proof}
+$X$ depends on the germ $e_K$ only, not on the length of $s$.
+
+\section{A fixed graph: proof of Theorem~\ref{B}}
+By the Peter--Weyl theorem $L^2=\bigoplus_n\cH_n$, where $\cH_n$ is spanned by the spin network functions with $2\sum_ej_e=n$. Each $\cH_n$ has finite dimension and $\cS$ is the algebraic sum. A matrix element of a spin $l$ holonomy along a path of $q$ edges changes $n$ by at most $r=2lq$ and has norm at most $1$. The operator $X$ of Lemma~\ref{vertex} preserves $n$, and $\norm{XP_n}\le C\,n$ since $s_v\le n$. The trace is a sum of $2l+1$ matrix elements. So the blocks of $\tr(h_aX)$ and of its adjoint from $\cH_n$ to $\cH_m$ vanish for $\abs{m-n}>r$ and have norm at most $C'\max(m,n)\le C''(1+\min(m,n))$, in either order of the two factors. $D$ is block diagonal with finite blocks. Lemma~\ref{crit} with $c(n)=C(1+n)$ applies.
+
+On an infinite graph let $F$ be the finite set of edges that occur in $E$. $H$ keeps the spins of the other edges, so the space is an orthogonal sum of invariant subspaces, one for each choice of these spins. On each of them grade by the spins of $F$, and use Lemma~\ref{glue}. The gauge invariant part is a reducing subspace, spanned by the spin networks in $\cS$.\qed
+
+\section{Thiemann's Euclidean constraint: proof of Theorem~\ref{A}}\label{secA}
+\subsection{The domain}
+Let $g_0$ be a finite piecewise analytic graph without superfluous two-valent vertices. The operator of \cite[Section~3.2.1]{Q2} attaches \emph{arcs} (smooth exceptional edges): for each vertex $v$ and each edge $e_I$ at $v$ there is a segment $s_I$ of $e_I$ from $v$ to a point $x_I$, and for each pair $e_I,e_J$ at $v$ an arc $a_{IJ}$ from $x_I$ to $x_J$, tangent to the edges at its ends. The arcs do not meet each other or $g_0$ elsewhere. If an arc is already present, it is used again.
+
+\emph{Convention.} For each $g_0$ the points $x_I$ and the arcs $a_{IJ}$ are chosen once, as functions of $g_0$ and of the pair only, whichever arcs are present. Let $G(g_0)$ be the finite graph formed by $g_0$ and all these arcs. Some convention of this kind is needed: \cite[p.~13]{Q2} fixes the arcs only up to diffeomorphisms, and if an arc could return at another place after it was removed, the operator would not be symmetric. The review states it in this form: the repeated action always adds the same smooth edge \cite[p.~176]{T1}.
+
+Let $\cS(g_0)$ be the span of the gauge invariant spin network functions on $G(g_0)$ whose spin is different from zero on each edge of $G(g_0)$ that is a part of $g_0$; the spins of the arcs are arbitrary. These are the spin networks whose minimal graph $g$ satisfies $g_0\subset g\subset G(g_0)$. The graph $g$ determines $g_0$, since the arcs are not analytic \cite[Definition~3.2]{Q2}. So the spaces $\cS(g_0)$ are orthogonal to each other, and the operator is well defined on their sum $\cD$. We work in the closure of $\cD$. It contains the whole Hilbert space of piecewise analytic graphs, since the spin networks on $g_0$ lie in $\cS(g_0)$.
+
+\begin{remark} Read literally, the domain in \cite{Q2} is the union of the functions $C^3$ on all extended graphs. This is larger, and the operator is not symmetric on it. Let $g_0$ have edges $e_1,e_2,e_3$ at $v$, and let the analytic edge $e_5$ cross the arc $a_{12}(g_0)$. The graph $g_0\cup e_5$ needs another arc $a_{12}'$. A spin network $T$ on $g_0\cup a_{12}'$ is a function on the extended graph of $g_0\cup e_5$. If the operator acts on $T$ by the rule for $g_0\cup e_5$, it can remove the arc $a_{12}'$, but to the resulting state on $g_0$ it adds only $a_{12}(g_0)$. The construction in \cite[p.~14]{Q2} uses that two functions with a non-zero inner product have the same skeleton. This is true for functions which depend on all edges of their skeleton, and $\cD$ consists of these. The aim stated in \cite[p.~12]{Q2} is that the constraint acts on a graph with added arcs in the same way as on the graph from which it came. The convention above does this.\end{remark}
+
+\subsection{What is used from the construction}
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item[(a)] The vertices $x_I$ do not contribute, because all tangents there are collinear and the volume vanishes \cite[Lemma~3.1]{Q2}.
+\item[(b)] By \cite[(3.9), (3.10)]{Q1} and \cite[Corollary~3.1]{Q2}, on $\cS(g_0)$
+\[H^E[N]=\sum_{v\in V(g_0)}8N_v\sum_{\Delta}\hat p_\Delta\hat E(v)^{-1/2}\,h_\Delta\,\hat p_\Delta\hat E(v)^{-1/2},\qquad h_\Delta=-\frac1{3i\ell_P^2}\eps^{ijk}\tr\bigl(\{h_{\alpha_{ij}},h_{s_k}[h_{s_k}^{-1},V_v]\}\bigr).\]
+Here $\Delta$ runs over the triples of edges of $g_0$ at $v$, $s_1,s_2,s_3$ are their segments, $\alpha_{ij}$ is the loop $s_i\,a_{ij}\,s_j^{-1}$, the holonomies have spin $\frac12$, $\hat p_\Delta$ is the projection on non-zero spin on $s_1,s_2,s_3$, and $\hat E(v)=\sum_\Delta\hat p_\Delta$.
+\end{enumerate}
+
+\subsection{Proof}
+On $\cS(g_0)$ all $\hat p_\Delta$ are equal to $1$ and $\hat E(v)$ is the number $E_v$ of triples at $v$. Vertices with fewer than three edges give no term. The operator $h_\Delta$ changes only the spins of the two segments and of the arc of a loop $\alpha_{ij}$. After the second $\hat p_\Delta$ the spins on the segments are not zero, and the other parts of $g_0$ have kept their spins. So $\cS(g_0)$ is invariant, and there
+\[H^E[N]=\sum_{v}\frac{8N_v}{E_v}\sum_\Delta\hat p_\Delta\,h_\Delta .\]
+Since $h_\Delta$ is symmetric on the functions on $G(g_0)$ and $\hat p_\Delta=1$ on $\cS(g_0)$, this is a symmetric operator. Every loop consists of three edges of $G(g_0)$. Grade $\cS(g_0)$ by $n=2\sum_ej_e$ over the edges of $G(g_0)$. As in the proof of Theorem~\ref{B}, with Lemma~\ref{vertex}, the blocks from $n$ to $m$ vanish for $\abs{m-n}>3$ and have norm at most $C(1+\min(m,n))$, where $C$ depends on $g_0$ and on the finitely many numbers $N_v$, $v\in V(g_0)$. By Lemma~\ref{crit} the operator is essentially self-adjoint on $\cS(g_0)$. By Lemma~\ref{glue} it is essentially self-adjoint on $\cD$. A symmetric extension of an essentially self-adjoint operator has the same closure.
+
+With the arcs of $G(g_0)$ kept fixed, the formula in (b) defines a symmetric operator on all gauge invariant spin network functions on $G(g_0)$, also those with spin zero on parts of $g_0$. The operators $\hat p_\Delta\hat E(v)^{-1/2}$ keep the spins and have norm at most one. So the blocks have the same bounds, and the operator is essentially self-adjoint there too. This answers the question of \cite[p.~16]{Q2} for each finite graph.\qed
+
+\section{Loops at a vertex: proof of Theorems~\ref{C} and \ref{D}}
+\subsection{What is used from the construction}
+We use the following from \cite[Sections III.C, III.D]{AALM} and \cite[Section IV]{ALM}.
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item[(a)] $\cH_{\rm vtx}$ is the orthogonal sum, over finite sets $V$ of points and classes $[g]$ of graphs with vertex set $V$ under the diffeomorphisms that fix $V$ pointwise, of spaces $\cH_{[g]}$. The averaging map $\eta$ is an isometry from the $\Sym(g)$-invariant vectors of $\cH_g$ onto $\cH_{[g]}$ and it kills their complement. So $\norm{\eta(F)}\le\norm F$ for $F\in\cH_g$.
+\item[(b)] The adjoint $T_v$ of the Euclidean operator at $v$ acts by $T_v\eta(F)=\sum_p\eta(A_pF)$, where $p=(I,J)$ runs over ordered pairs of germs at $v$. $A_p$ multiplies by the holonomy, with a fixed spin $l$, of a new loop $a_p$ from $v$ to $v$ and acts on the germs at $v$; all old edge spins are kept. The loop is unique up to diffeomorphisms.
+\item[(c)] Let $\ord(e,f)\ge0$ be the order of tangency of two germs at $v$, equal to zero if they are transversal or leave $v$ in opposite directions, and let $k_I$ be the largest order of $e_I$ with another germ. One end $a'$ of the loop $a_{(I,J)}$ has $\ord(a',e_I)=k_I+1$, the other end $a''$ has $\ord(a'',e_J)=k_J+1$.
+\item[(d)] The Lorentzian part keeps the graph and all spins, and acts on the germs at $v$ only.
+\end{enumerate}
+In \cite{AALM} the pairs are transversal. In \cite{ALM} the sum runs over all triples of edges, so tangent pairs can occur, and we allow them. The operators of the theorems are, on the span $\cS$ of the spin network states and up to constant factors, $\sum_vN_v(T_v+T_v^\dagger+D_v)$ with $D_v$ from (d). $T_v^\dagger$ removes loops of spin $l$ and maps $\cS$ to itself, since a graph has finitely many loops.
+
+Starting from one class and adding or removing such loops one gets an invariant subspace of $\cS$, which we call a component. On it the set $V$ is fixed and all edge spins lie in a finite set. $\cS$ is an orthogonal sum of components. By Lemma~\ref{glue} it is enough to treat one of them.
+
+\subsection{The tree of germs}
+If $e,h$ agree to order $p$ and $h,f$ to order $q$, then $e,f$ agree at least to order $\min(p,q)$. So $\ord$ is an ultrametric, and its balls form a rooted tree $\cT$ whose leaves are the germs at $v$. A node is a ball with at least two elements; its children are the maximal balls inside it; its degree is the number of children. $\Sym(g)$ acts on $\cT$ by isometries (bijections of the leaves that preserve $\ord$). For a node or tree $\nu$ let $\abs\nu$ be the number of its leaves.
+
+By (c) and the ultrametric inequality $\ord(a',f)=\ord(e_I,f)$ for every other germ $f$. So $\{a',e_I\}$ is a new ball with two elements, in the place of the leaf $e_I$, and the same holds for $\{a'',e_J\}$. A loop adds two binary nodes at old leaves and changes no other degree. Therefore
+\[\beta=\sum_{\text{nodes}}\max(0,\text{degree}-2)\]
+is constant on a component. Moreover, the unordered pair $\{I,J\}$ is determined by the loop $a_{(I,J)}$.
+
+\begin{lemma}\label{pseudo} Let $z,z'$ be leaves of a finite ultrametric tree $A$ such that $A-z$ and $A-z'$ are isometric. Then an isometry of $A$ maps $z$ to $z'$.\end{lemma}
+\begin{proof} Induction on $\abs A$. Let $k$ be the smallest order in $A$ and $C_1,\dots,C_q$, $q\ge2$, the children of the root.
+
+(i) $z,z'\in C_1$. Comparing the children of $A-z$ and $A-z'$ up to isometry we get that $C_1-z$ and $C_1-z'$ are isometric. Use the induction hypothesis in $C_1$ and the identity elsewhere.
+
+(ii) $z\in C_1$, $z'\in C_2$, both of size at least two. Then $\{C_1-z,C_2\}=\{C_1,C_2-z'\}$ as multisets up to isometry. By size, $C_1-z$ is isometric to $C_2-z'$ and there is an isometry $\phi:C_2\to C_1$. So $C_1-z$ is isometric to $C_1-\phi(z')$, and by induction an isometry $\chi$ of $C_1$ maps $z$ to $\phi(z')$. The map that is $\phi^{-1}\chi$ on $C_1$, $\phi$ on $C_2$ and the identity elsewhere is what we want.
+
+(iii) $C_1=\{z\}$ and $z'\in C_2$ with $\abs{C_2}\ge2$. The smallest order of $A-z'$ is $k$ and its root has $q$ children. For $q\ge3$ the root of $A-z$ has $q-1$ children; for $q=2$ the smallest order of $A-z=C_2$ is larger than $k$. So this case does not occur.
+
+(iv) $C_1=\{z\}$, $C_2=\{z'\}$: exchange them.\end{proof}
+
+Let $z$ be a leaf and let $\nu$ be a binary node on the path from $z$ to the root, with children $A\ni z$ and $B$. We call $\nu$ \emph{balanced for} $z$ if $\abs A\ge2$ and $A-z$ is isometric to $B$. Let $b(z)$ be the number of balanced nodes for $z$, the root included.
+\begin{lemma}\label{bal} For a tree with $n$ leaves, $\sum_z4^{b(z)}\le9\cdot3^\beta\,n^2\log_2(2n)$.\end{lemma}
+\begin{proof} For $n=1$ the sum is $1$. Let $n\ge2$ and $Z_b=\{z:b(z)\ge b\}$, $b\ge1$. We show
+\begin{equation}\label{Zb}\abs{Z_b}\le4\cdot3^\beta\,2^{-b}\,n\log_2n,\qquad Z_b\ne\emptyset\Rightarrow2^b<n .\end{equation}
+Let $z\in Z_b$, let $\nu_1,\nu_2,\dots$ be the balanced nodes for $z$ from below, and $A_i$ the child of $\nu_i$ containing $z$. Then $\abs{\nu_i}=2\abs{A_i}-1$ and $A_{i+1}\supset\nu_i$, so $\abs{A_{i+1}}-1\ge2(\abs{A_i}-1)$ and $\abs{A_i}-1\ge2^{i-1}$. Hence $n\ge\abs{\nu_b}=2\abs{A_b}-1>2^b$.
+
+Attach $z$ to $\nu_b$. Fix a node $\nu$ whose two children $A,B$ satisfy $\abs A=\abs B+1$. All $z$ attached to $\nu$ lie in $A$, and $A-z$ is isometric to $B$. By Lemma~\ref{pseudo} they lie in one orbit $O$ of $\Isom(A)$. The size of $O$ is the product, over the nodes on the path of $z$ inside $A$, of the number of children isometric to the child that contains $z$. Nodes of degree $d\ge3$ give at most $d\le3^{d-2}$, together at most $3^\beta$. The $b-1$ balanced nodes give $1$, since their children have different sizes. Let $u$ be the number of binary nodes on the path with isometric children; they give $2$ each. Other binary nodes give $1$. Going down the path, the number (size minus $1$) is at least halved at each of these $b-1+u$ nodes, and it is at least $1$ at the last one. So $2^{u+b-2}\le\abs A-1$ and $\abs O\le3^\beta2^u\le4\cdot3^\beta2^{-b}\abs A$.
+
+It remains to sum $\abs A$ over the binary nodes whose children differ in size by one, $A$ being the larger child. If a leaf lies in the larger child for $m$ such nodes, the computation above gives $2^m<n$. So the sum is at most $n\log_2n$, which proves \eqref{Zb}. Finally
+\[\sum_z4^{b(z)}\le n+\sum_{b\ge1}4^b\abs{Z_b}\le n+4\cdot3^\beta n\log_2n\sum_{2^b<n}2^b\le n+8\cdot3^\beta n^2\log_2n .\qedhere\]\end{proof}
+
+\subsection{How many loops give the same state}
+Let $g'$ be a graph with $n$ germs at $v$, with tree $\cT'$, and let $\lambda$ be a loop of $g'$ at $v$ which can be removed. Its ends $\lambda_1,\lambda_2$ are leaves of $\cT'$. By the previous section their siblings are leaves $x\ne y$, and $\lambda$ is the loop attached to the pair $\{x,y\}$ in $g=g'-\lambda$. Let $\mu$ be the node of $\cT'$ at which $\lambda_1$ and $\lambda_2$ separate, that is, the smallest ball that contains both. Let $b_1,b_2$ be the numbers of nodes strictly below $\mu$ that are balanced for $\lambda_1$ and for $\lambda_2$.
+\begin{lemma}\label{orbit} The orbit of $(x,y)$ under $\Sym(g'-\lambda)$ has at most $2\cdot9^\beta\,\frac{2n}{\abs\mu}\,2^{b_1+b_2}$ elements.\end{lemma}
+\begin{proof} It is contained in the orbit under the isometries of the tree of $g'-\lambda$. In that tree the nodes on the paths of $x$ and $y$ are those of $\cT'$ with $\lambda_1,\lambda_2$ removed, except $\{\lambda_1,x\}$ and $\{\lambda_2,y\}$, which have become leaves. The number of images of the pair is at most a product over these nodes.
+
+\emph{Nodes of degree $d\ge3$.} Above $\mu$ and below $\mu$ they give at most $d\le3^{d-2}$, and $\mu$ itself gives at most $d(d-1)\le9^{d-2}$. Together this is at most $9^\beta$.
+
+\emph{Binary nodes.} If $\mu$ is binary it gives at most $2$. A binary node below $\mu$, on the path of $x$ say, gives $2$ if its two children become isometric when $\lambda_1$ is removed, and $1$ otherwise; the first happens exactly if it is balanced for $\lambda_1$. So these nodes give $2^{b_1+b_2}$. Let $c$ be the number of binary nodes above $\mu$ whose children become isometric when $\lambda$ is removed. They give $2^c$. Such a node has a child $A\supset\mu$ and a child of size $\abs A-2$, so it has $2\abs A-2$ leaves. Hence the number (size minus $2$) at least doubles from $\mu$ to the first of these nodes, and from each of them to the next. This gives $n-2\ge2^c(\abs\mu-2)$. Since $\mu$ contains $\lambda_1,x,\lambda_2,y$, we have $\abs\mu-2\ge\abs\mu/2$, and $2^c\le2n/\abs\mu$.\end{proof}
+For transversal pairs $\mu$ is the root and $2^c=1$. Tangent pairs need the factor $2^c$.
+
+For graphs $g,g'$ with $n-2$ and $n$ germs at $v$ let $w(g,g')$ be the number of ordered pairs $p$ of germs of $g$ at $v$ such that $g\cup a_p$ lies in the class $[g']$.
+\begin{lemma}\label{column} $\sum_{[g]}w(g,g')\le72\cdot27^\beta\,n^2(\log_2 2n)^2$ for every $g'$.\end{lemma}
+\begin{proof} A pair $p$ counted by $w(g,g')$ gives a loop $\lambda$ of $g'$ with $g'-\lambda\in[g]$, up to $\Sym(g')$. If two pairs give loops in the same orbit of $\Sym(g')$, there is a diffeomorphism that maps $g$ to $g$ and one new loop to the other, hence one unordered pair to the other. So the number of ordered pairs that belong to the orbit of $\lambda$ is at most twice the size of the orbit of $(x,y)$ under $\Sym(g'-\lambda)$. Summing over $[g]$ and using Lemma~\ref{orbit} we get
+\[\sum_{[g]}w(g,g')\le\sum_\lambda4\cdot9^\beta\,\frac{2n}{\abs{\mu(\lambda)}}\,2^{b_1+b_2}.\]
+Fix a node $\mu$ with children of sizes $a_1\ge a_2\ge\dots$, and consider the loops with one end in the $i$-th child and the other end in the $j$-th child, $i<j$. Different loops have different ends. So by the Cauchy--Schwarz inequality and Lemma~\ref{bal} in the two children, the sum of $2^{b_1+b_2}$ over these loops is at most $9\cdot3^\beta a_ia_j\log_2(2n)$. Next,
+\[\frac1{\abs\mu}\sum_{i<j}a_ia_j\le\frac{\abs\mu^2-a_1^2}{2\abs\mu}\le\abs\mu-a_1 .\]
+Finally $\sum_\mu(\abs\mu-a_1(\mu))\le n\log_2n$: the sum counts, for each leaf, the nodes $\mu$ on its path for which it is not in the largest child, and from the child to $\mu$ the size at least doubles. The product of the constants is $4\cdot9^\beta\cdot2\cdot9\cdot3^\beta=72\cdot27^\beta$.\end{proof}
+
+\subsection{Proof of the theorems}
+\emph{Size of one loop.} In \cite[(IV.10)]{ALM} the pair $(I,J)$ carries $E(v)^{-1}\sum_K$ of a constant times $\tr(h_{a_{IJ}}X_K)$, with $E(v)=n(n-1)(n-2)/6$ and $X_K$ as in Lemma~\ref{vertex}. On a component the spins are bounded by some $j$, so $s_v\le nj$ and $\norm{X_K}\le Cn$. Hence $\norm{A_p}\le Cn\cdot n/E(v)\le C'/n$. For $n<3$ the operator is zero. In \cite[(III.103)]{AALM} the pair carries $\kappa_1(v)$ times a bounded operator, so $\norm{A_p}\le C\abs{\kappa_1(v)}\le C'/n$ under the assumption of Theorem~\ref{D}.
+
+\emph{Blocks.} By (a) every vector of $\cH_{[g]}$ is $\eta(F)$ with $F$ invariant under $\Sym(g)$ and $\norm F=\norm{\eta(F)}$. So by (b) the block of $T_v$ from $\cH_{[g]}$ to $\cH_{[g']}$ has norm at most $C'w(g,g')/n$. For fixed $g$ with $n$ germs at $v$ the sum over $[g']$ of these numbers is at most $C'n$, since there are at most $n^2$ pairs. For fixed $g'$ the sum over $[g]$ is at most $C''n(\log_22n)^2$ by Lemma~\ref{column}, where $C''$ depends on $\beta$. By Schur's test the operator $T_v$, from valence $n$ to valence $n+2$ at $v$, has norm at most $C(1+n)\log(2+n)$.
+
+\emph{Conclusion.} Grade the component by $n=\sum_{v\in V}n_v$. The diagonal blocks come from the terms $D_v$. By (d) such a term acts at $v$ on the spin and intertwiner data of a vertex of valence at most $n$ with spins in a finite set and with signs $\sigma_{IJK}$; for fixed $n$ these are finitely many matrices, so the blocks are bounded. $T_v$ raises $n$ by $2$, and the off-diagonal blocks of $\sum_vN_v(T_v+T_v^\dagger+D_v)$ have norm at most $c(n)=C\sum_v\abs{N_v}\,(1+n)\log(2+n)$. The sum of $1/c(n)$ diverges, and Lemma~\ref{crit} applies. This proves Theorem~\ref{D}, and Theorem~\ref{C} for the operator on $\cS$. The operator \cite[(IV.24)]{ALM} is symmetric on its domain, which contains $\cS$, so it has the same closure.\qed
+
+\section{What is not covered}\label{notcov}
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item Thiemann's Lorentzian constraint. It contains $K=i[V,H^E]$, and for its blocks our estimates give only a power of the spins larger than one.
+\item The clock of irrotational dust \cite[(I.19)]{ALM2}. There the inverse volume stands on both sides of the Euclidean part, and we have no suitable bound for it.
+\item Theorem~\ref{D} with a constant $\kappa_1$. The same count gives blocks of size $n^2\log n$, and the criterion fails. This does not show that the operator has several extensions.
+\item The operators of \cite{ZLM} at vertices of valence three and more.
+\item The constraint of \cite{LS}, whose essential self-adjointness is assumed there. Its loops and coefficients are left open; it is covered if they are those of \cite{ALM}.
+\item Relations between the operators at different points, or for different lapse functions.
+\end{enumerate}
+
+\section*{Programs}
+No proof depends on a program. Four small programs test the lemmas, each with a control, a wrong statement that has to be rejected. They are in the repository\\ \url{https://github.com/arhancanli/quantavane-euclidean-constraint-self-adjoint}.\\ The first two compute the operator $X$ of Lemma~\ref{vertex} in two independent ways, with spin matrices and with functions on the group, and compare the results and the bound. The third tests Lemma~\ref{crit} on Jacobi matrices. The fourth tests Lemmas~\ref{pseudo}, \ref{bal} and \ref{orbit} on 95 trees with at most eight leaves, for the largest trees on every fourth loop.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proof has not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{Ak} N.~I.~Akhiezer, The Classical Moment Problem and Some Related Questions in Analysis, Oliver and Boyd 1965.
+\bibitem{AP} A.~B.~Aleksandrov, V.~V.~Peller, Operator H\"older--Zygmund functions, Adv.\ Math.\ 224 (2010) 910--966, arXiv:0907.3049.
+\bibitem{AALM} E.~Alesci, M.~Assanioussi, J.~Lewandowski, I.~M\"akinen, Hamiltonian operator for loop quantum gravity coupled to a scalar field, Phys.\ Rev.\ D 91 (2015) 124067, arXiv:1504.02068.
+\bibitem{AL} A.~Ashtekar, J.~Lewandowski, Quantum theory of geometry II: volume operators, Adv.\ Theor.\ Math.\ Phys.\ 1 (1998) 388--429, arXiv:gr-qc/9711031.
+\bibitem{ALM} M.~Assanioussi, J.~Lewandowski, I.~M\"akinen, New scalar constraint operator for loop quantum gravity, Phys.\ Rev.\ D 92 (2015) 044042, arXiv:1506.00299.
+\bibitem{ALM2} M.~Assanioussi, J.~Lewandowski, I.~M\"akinen, Time evolution in deparametrized models of loop quantum gravity, Phys.\ Rev.\ D 96 (2017) 024043, arXiv:1702.01688.
+\bibitem{Be} Ju.~M.~Berezanskii, Expansions in Eigenfunctions of Selfadjoint Operators, Translations of Mathematical Monographs 17, American Mathematical Society 1968, Chapter VII.
+\bibitem{GT} K.~Giesel, T.~Thiemann, Algebraic quantum gravity (AQG) IV: reduced phase space quantisation of loop quantum gravity, Class.\ Quantum Grav.\ 27 (2010) 175009, arXiv:0711.0119.
+\bibitem{LS} J.~Lewandowski, H.~Sahlmann, Symmetric scalar constraint for loop quantum gravity, Phys.\ Rev.\ D 91 (2015) 044022, arXiv:1410.5276.
+\bibitem{Ne} E.~Nelson, Time-ordered operator products of sharp-time quadratic forms, J.\ Funct.\ Anal.\ 11 (1972) 211--219.
+\bibitem{RS1} M.~Reed, B.~Simon, Methods of Modern Mathematical Physics I: Functional Analysis, Academic Press 1972.
+\bibitem{RS} M.~Reed, B.~Simon, Methods of Modern Mathematical Physics II: Fourier Analysis, Self-Adjointness, Academic Press 1975.
+\bibitem{RSm} C.~Rovelli, L.~Smolin, Discreteness of area and volume in quantum gravity, Nucl.\ Phys.\ B 442 (1995) 593--622, arXiv:gr-qc/9411005.
+\bibitem{Q1} T.~Thiemann, Quantum spin dynamics (QSD), Class.\ Quantum Grav.\ 15 (1998) 839--873, arXiv:gr-qc/9606089.
+\bibitem{Q2} T.~Thiemann, Quantum spin dynamics (QSD) II, Class.\ Quantum Grav.\ 15 (1998) 875--905, arXiv:gr-qc/9606090. Page numbers are those of the arXiv version.
+\bibitem{T1} T.~Thiemann, Introduction to modern canonical quantum general relativity, arXiv:gr-qc/0110034.
+\bibitem{T2} T.~Thiemann, Modern Canonical Quantum General Relativity, Cambridge University Press 2007.
+\bibitem{T3} T.~Thiemann, Canonical quantum gravity, constructive QFT and renormalisation, arXiv:2003.13622.
+\bibitem{ZLM} C.~Zhang, J.~Lewandowski, Y.~Ma, Towards the self-adjointness of a Hamiltonian operator in loop quantum gravity, Phys.\ Rev.\ D 98 (2018) 086014, arXiv:1805.08644.
+\end{thebibliography}
+\end{document}
