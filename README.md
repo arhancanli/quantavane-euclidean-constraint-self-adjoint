@@ -1,6 +1,6 @@
 # The symmetric Euclidean Hamiltonian constraint of loop quantum gravity is essentially self-adjoint
 
-**Arhan Canli** (Quantavane). Preprint, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 In 1996 Thomas Thiemann constructed a symmetric Euclidean Hamiltonian constraint for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)). He proved that it has self-adjoint extensions and conjectured that there is only one (end of Section 3.2.2). This paper proves the conjecture for the operator with one fixed arc for each pair of edges at a vertex. A rule of this kind is needed for the operator to be symmetric (Section 5.1).
 
@@ -38,7 +38,7 @@ No proof depends on them. Python 3.9 or newer; the first two need numpy. Each ne
 | `check_counting.py` | Lemmas 11, 12 and 13 on 95 trees with at most eight leaves |
 
 ## Status
-Not peer reviewed, and nobody outside the project has checked it. The proof has not been formalized in a proof assistant. AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
+Not peer reviewed, and nobody outside the project has checked it. The analytic criterion behind the proof (Lemma 5, for complete spaces H_n) is proved in Lean 4 in the folder `lean`, with Mathlib and the three standard axioms only; the workflow builds it and replays it through the kernel. The rest of the proof has not been formalized. AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
 
 ## Licence
 Copyright (c) 2026 Arhan Canli (Quantavane). Text: CC BY 4.0 (`LICENSE`). Programs: MIT (`LICENSE-CODE`).

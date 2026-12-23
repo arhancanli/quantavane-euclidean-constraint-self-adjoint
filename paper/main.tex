@@ -10,7 +10,7 @@
 \emergencystretch=1.5em
 \title{\vspace{-8mm}The symmetric Euclidean Hamiltonian constraint\\of loop quantum gravity is essentially self-adjoint}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, 24 December 2026}
+\date{Preprint, version 1.1, 24 December 2026}
 \begin{document}
 \maketitle
 
@@ -206,7 +206,7 @@ Finally $\sum_\mu(\abs\mu-a_1(\mu))\le n\log_2n$: the sum counts, for each leaf,
 No proof depends on a program. Four small programs test the lemmas, each with a control, a wrong statement that has to be rejected. They are in the repository\\ \url{https://github.com/arhancanli/quantavane-euclidean-constraint-self-adjoint}.\\ The first two compute the operator $X$ of Lemma~\ref{vertex} in two independent ways, with spin matrices and with functions on the group, and compare the results and the bound. The third tests Lemma~\ref{crit} on Jacobi matrices. The fourth tests Lemmas~\ref{pseudo}, \ref{bal} and \ref{orbit} on 95 trees with at most eight leaves, for the largest trees on every fourth loop.
 
 \section*{Statement on the use of artificial intelligence, and status}
-AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proof has not been formalized in a proof assistant.
+AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. Lemma~\ref{crit} is also proved in Lean~4 for complete spaces $\cH_n$ with $\cS_n=\cH_n$, together with the step from the equations $A^*\psi=\pm i\psi$ to a self-adjoint closure (folder \texttt{lean} of the repository). On a fixed finite graph the spaces $\cH_n$ have finite dimension, so this is the form used for Theorems~\ref{A} and~\ref{B}. The rest of the proof has not been formalized.
 
 \begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
 \bibitem{Ak} N.~I.~Akhiezer, The Classical Moment Problem and Some Related Questions in Analysis, Oliver and Boyd 1965.
