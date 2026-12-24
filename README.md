@@ -1,8 +1,8 @@
 # The symmetric Euclidean Hamiltonian constraint of loop quantum gravity is essentially self-adjoint
 
-**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.3, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
-In 1996 Thomas Thiemann constructed a symmetric Euclidean Hamiltonian constraint for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)). He proved that it has self-adjoint extensions and conjectured that there is only one (end of Section 3.2.2). This paper proves the conjecture for the operator with one fixed arc for each pair of edges at a vertex. A rule of this kind is needed for the operator to be symmetric (Section 5.1).
+In 1996 Thomas Thiemann constructed a symmetric Euclidean Hamiltonian constraint for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)). Thiemann proved that it has self-adjoint extensions and conjectured that there is only one (end of Section 3.2.2). This paper proves the conjecture for the operator with one fixed arc for each pair of edges at a vertex. A rule of this kind is needed for the operator to be symmetric (Section 5.1).
 
 ## Results
 - **Theorem 1.** For every real lapse function the operator is essentially self-adjoint, on the span of the spin networks between a piecewise analytic graph and the finite graph that the operator can reach from it.
@@ -19,7 +19,7 @@ In 1996 Thomas Thiemann constructed a symmetric Euclidean Hamiltonian constraint
 A symmetric operator can have many self-adjoint versions, one, or none. Here there is exactly one. So the spectrum of the operator involves no hidden further choice, and no boundary condition at infinite spin is needed.
 
 ## Limits
-- The Euclidean part of Thiemann's constraint only, not his Lorentzian constraint.
+- The Euclidean part of Thiemann's constraint only, not the Lorentzian constraint.
 - Uniqueness of a self-adjoint operator, not a solution of the dynamics. Nothing about zero being in the spectrum, about anomalies, or about the classical limit.
 - The choices made in the construction of the operator remain. The constructions of the cited papers are used as stated there.
 - Not covered: the dust clock of arXiv:1702.01688 with the inverse volume, a constant κ₁ in Theorem 4, the sum of square roots over several points, and the operators of arXiv:1805.08644 at vertices with three or more edges.
@@ -29,6 +29,7 @@ The proofs are by hand and are given in full. The parts to read with most care a
 
 ## Versions
 - **1.2** (24 December 2026): Falconi and Ginibre and Velo are credited for the criterion. The theorems, the proofs, the Lean files and the programs are unchanged.
+- **1.3** (24 December 2026): a remark in Thiemann's review of 2001 (gr-qc/0110034, p. 176) on Nelson's analytic vector theorem, and earlier results on small models (arXiv:1006.2451, arXiv:1904.07046), are credited. Theorems, proofs, Lean files and programs are unchanged.
 - **1.1** (24 December 2026): proof of the criterion in Lean 4.
 - **1.0** (24 December 2026): first version.
 
