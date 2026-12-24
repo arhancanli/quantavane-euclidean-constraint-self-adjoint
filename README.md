@@ -1,6 +1,6 @@
 # The symmetric Euclidean Hamiltonian constraint of loop quantum gravity is essentially self-adjoint
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 In 1996 Thomas Thiemann constructed a symmetric Euclidean Hamiltonian constraint for loop quantum gravity ([gr-qc/9606090](https://arxiv.org/abs/gr-qc/9606090)). He proved that it has self-adjoint extensions and conjectured that there is only one (end of Section 3.2.2). This paper proves the conjecture for the operator with one fixed arc for each pair of edges at a vertex. A rule of this kind is needed for the operator to be symmetric (Section 5.1).
 
@@ -12,7 +12,7 @@ In 1996 Thomas Thiemann constructed a symmetric Euclidean Hamiltonian constraint
 
 ## The idea
 1. The volume is a square root of a cubic expression in the spins. One holonomy changes this expression by at most a constant times j², so it changes the volume by at most a constant times j. One action of the constraint moves the spins by a bounded amount with a coefficient at most linear in the spins.
-2. A cut-off argument of Carleman type shows that such an operator has exactly one self-adjoint extension. In classical terms no spin becomes infinite in a finite time.
+2. A cut-off argument of Carleman type shows that such an operator has exactly one self-adjoint extension. In classical terms no spin becomes infinite in a finite time. The criterion itself is known: Carleman for Jacobi matrices, Berezanskii for blocks, M. Falconi ([arXiv:1405.6570](https://arxiv.org/abs/1405.6570), 2015) for Fock spaces, who credits the idea to J. Ginibre and G. Velo (1970). New is the proof that the constraint satisfies it.
 3. In Theorems 3 and 4 the spins are fixed and the number of edges at a vertex grows. There one has to count how many loops give the same state after averaging over diffeomorphisms. The count is at most n²(log n)², just small enough.
 
 ## What it means
@@ -26,6 +26,11 @@ A symmetric operator can have many self-adjoint versions, one, or none. Here the
 
 ## What a reader should check
 The proofs are by hand and are given in full. The parts to read with most care are Section 5.1 (the domain, and the convention for the arcs), Lemma 9 (the vertex estimate) and Section 6 (Lemmas 11 to 14, the count).
+
+## Versions
+- **1.2** (24 December 2026): Falconi and Ginibre and Velo are credited for the criterion. The theorems, the proofs, the Lean files and the programs are unchanged.
+- **1.1** (24 December 2026): proof of the criterion in Lean 4.
+- **1.0** (24 December 2026): first version.
 
 ## Programs
 No proof depends on them. Python 3.9 or newer; the first two need numpy. Each needs about a second, contains a control, and ends with one line `RESULT ALL CHECKS PASSED`. Details are in `programs/README.txt`.

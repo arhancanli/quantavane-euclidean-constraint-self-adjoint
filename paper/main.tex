@@ -10,7 +10,7 @@
 \emergencystretch=1.5em
 \title{\vspace{-8mm}The symmetric Euclidean Hamiltonian constraint\\of loop quantum gravity is essentially self-adjoint}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 1.1, 24 December 2026}
+\date{Preprint, version 1.2, 24 December 2026}
 \begin{document}
 \maketitle
 
@@ -57,7 +57,7 @@ The spectrum of the operator, and the space of solutions defined through that sp
 \end{itemize}
 
 \subsection{Earlier work}
-The operator, its symmetry, the existence of extensions and the conjecture are due to Thiemann. A search by title and by phrase among the papers that cite \cite{Q2,ALM,ZLM} showed no earlier proof. We could not read the text of the book \cite{T2}; its table of contents has a section on essential self-adjointness for the flux operators, but none for the Hamiltonian constraint. The abstract criterion (Lemma~\ref{crit}) is of a well known type: Carleman's condition for Jacobi matrices \cite{Ak}, its block version \cite{Be}, and the commutator theorem of Nelson \cite{Ne}, \cite[Section~X.5]{RS}, which is the tool of \cite{ZLM}. Lemma~\ref{root} is a case of the operator H\"older estimates of Aleksandrov and Peller \cite{AP}, up to the constant; for positive matrices such estimates are older. We give short proofs of both.
+The operator, its symmetry, the existence of extensions and the conjecture are due to Thiemann. A search by title and by phrase among the papers that cite \cite{Q2,ALM,ZLM} showed no earlier proof. We could not read the text of the book \cite{T2}; its table of contents has a section on essential self-adjointness for the flux operators, but none for the Hamiltonian constraint. The abstract criterion (Lemma~\ref{crit}) is of a well known type: Carleman's condition for Jacobi matrices \cite{Ak}, its block version \cite{Be}, and the commutator theorem of Nelson \cite{Ne}, \cite[Section~X.5]{RS}, which is the tool of \cite{ZLM}. In quantum field theory the same argument, with the number of particles in place of the spins, is a known general criterion: Falconi \cite[Theorem~3.1]{Fa} proves essential self-adjointness on vectors with finitely many particles if one application of the interaction changes this number by at most two, the part that changes it is bounded on vectors with $n$ particles by a constant times $n+1$, and the part that keeps it is bounded relative to the free operator, with a constant that may depend on $n$ in any way. He credits the idea to Ginibre and Velo \cite{GV} (1970; quoted here from \cite{Fa}, we have not read their article). So the criterion is not new; what we add is the proof that the constraint satisfies it. Lemma~\ref{root} is a case of the operator H\"older estimates of Aleksandrov and Peller \cite{AP}, up to the constant; for positive matrices such estimates are older. We give short proofs of both.
 
 Theorem~\ref{D} does not settle the question left open in \cite{ZLM}. That paper uses another assignment of loops, where the valence stays and the spins grow, and it reports terms quadratic in the spins at vertices of valence three. Our criterion does not apply to such terms. In the physical Hamiltonian of algebraic quantum gravity \cite{GT} a square root of a positive operator is taken with its Friedrichs extension. That gives existence; it is a different operator from those treated here. In 2020 Thiemann wrote that a Hamiltonian which keeps the graph, the projection of the constraint to each graph with a Lorentzian part included, is essentially self-adjoint \cite[after (3.25)]{T3}. No proof is given there. That operator adds no arcs, and our estimates do not cover its Lorentzian part.
 
@@ -205,6 +205,9 @@ Finally $\sum_\mu(\abs\mu-a_1(\mu))\le n\log_2n$: the sum counts, for each leaf,
 \section*{Programs}
 No proof depends on a program. Four small programs test the lemmas, each with a control, a wrong statement that has to be rejected. They are in the repository\\ \url{https://github.com/arhancanli/quantavane-euclidean-constraint-self-adjoint}.\\ The first two compute the operator $X$ of Lemma~\ref{vertex} in two independent ways, with spin matrices and with functions on the group, and compare the results and the bound. The third tests Lemma~\ref{crit} on Jacobi matrices. The fourth tests Lemmas~\ref{pseudo}, \ref{bal} and \ref{orbit} on 95 trees with at most eight leaves, for the largest trees on every fourth loop.
 
+\section*{Versions}
+Version 1.0, 24 December 2026: first version. Version 1.1, 24 December 2026: proof of the criterion in Lean~4. Version 1.2, 24 December 2026: the criterion of Falconi and the work of Ginibre and Velo are credited. The theorems, their numbers, the proofs, the Lean files and the programs are those of version 1.1.
+
 \section*{Statement on the use of artificial intelligence, and status}
 AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. Lemma~\ref{crit} is also proved in Lean~4 for complete spaces $\cH_n$ with $\cS_n=\cH_n$, together with the step from the equations $A^*\psi=\pm i\psi$ to a self-adjoint closure (folder \texttt{lean} of the repository). On a fixed finite graph the spaces $\cH_n$ have finite dimension, so this is the form used for Theorems~\ref{A} and~\ref{B}. The rest of the proof has not been formalized.
 
@@ -216,7 +219,9 @@ AI tools were used for assistance in all parts of this work: finding and writing
 \bibitem{ALM} M.~Assanioussi, J.~Lewandowski, I.~M\"akinen, New scalar constraint operator for loop quantum gravity, Phys.\ Rev.\ D 92 (2015) 044042, arXiv:1506.00299.
 \bibitem{ALM2} M.~Assanioussi, J.~Lewandowski, I.~M\"akinen, Time evolution in deparametrized models of loop quantum gravity, Phys.\ Rev.\ D 96 (2017) 024043, arXiv:1702.01688.
 \bibitem{Be} Ju.~M.~Berezanskii, Expansions in Eigenfunctions of Selfadjoint Operators, Translations of Mathematical Monographs 17, American Mathematical Society 1968, Chapter VII.
+\bibitem{Fa} M.~Falconi, Self-adjointness criterion for operators in Fock spaces, Math.\ Phys.\ Anal.\ Geom.\ 18 (2015) 2, arXiv:1405.6570.
 \bibitem{GT} K.~Giesel, T.~Thiemann, Algebraic quantum gravity (AQG) IV: reduced phase space quantisation of loop quantum gravity, Class.\ Quantum Grav.\ 27 (2010) 175009, arXiv:0711.0119.
+\bibitem{GV} J.~Ginibre, G.~Velo, Renormalization of a quadratic interaction in the Hamiltonian formalism, Commun.\ Math.\ Phys.\ 18 (1970) 65--81.
 \bibitem{LS} J.~Lewandowski, H.~Sahlmann, Symmetric scalar constraint for loop quantum gravity, Phys.\ Rev.\ D 91 (2015) 044022, arXiv:1410.5276.
 \bibitem{Ne} E.~Nelson, Time-ordered operator products of sharp-time quadratic forms, J.\ Funct.\ Anal.\ 11 (1972) 211--219.
 \bibitem{RS1} M.~Reed, B.~Simon, Methods of Modern Mathematical Physics I: Functional Analysis, Academic Press 1972.

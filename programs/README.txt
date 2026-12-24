@@ -1,5 +1,5 @@
 Programs for "The symmetric Euclidean Hamiltonian constraint of loop quantum gravity is essentially self-adjoint"
-(Arhan Canli, Quantavane), version 1.1
+(Arhan Canli, Quantavane), version 1.2; the programs are those of version 1.1
 
 Python 3.9 or newer; the first two programs need numpy (python3 -m pip install numpy). Run them inside this folder.
 The last line is RESULT ALL CHECKS PASSED, or the number of failed checks and an exit code different from zero.
