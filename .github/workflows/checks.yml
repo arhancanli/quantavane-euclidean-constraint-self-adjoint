@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 -m pip install numpy
+      - run: python3 -m pip install numpy python-flint
       - name: The vertex operator with spin matrices, with control
         run: ./run_and_check.sh python3 check_vertex_spins.py
       - name: The same operator on the group, with control
@@ -29,3 +29,26 @@ jobs:
         run: ./run_and_check.sh python3 check_criterion.py
       - name: The count of loops on trees, exact, with control
         run: ./run_and_check.sh python3 check_counting.py
+      - name: Theorem 18, the enclosed matrix element, with controls
+        run: ./run_and_check.sh python3 check_lorentz.py
+      - name: Theorem 18, the same matrices in another way, with control
+        run: ./run_and_check.sh python3 check_lorentz_limit.py
+      - name: Operators at different vertices after averaging, with control
+        run: ./run_and_check.sh python3 check_averaged.py
+      - name: The criteria on trees, with control
+        run: ./run_and_check.sh python3 check_trees.py
+  finite-j:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install numpy scipy
+      - name: Theorem 18, finite j against the limit, with control
+        run: ./run_and_check.sh python3 check_lorentz_finite.py
